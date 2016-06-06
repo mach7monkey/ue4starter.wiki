@@ -18,7 +18,7 @@ _NOTE: Specific versions provided at time of writing. I'll try to keep this upda
 
 1. Create a new Unreal Engine C++ project on a disk with at least ~10GB free space.
 
-2. Using Windows File Explorer, locate the directory of your project, right-click on it and choose "Git Bash Here"
+2. Using Windows File Explorer, locate the directory of your newly created project, right-click on it and choose "Git Bash Here".
 
 3. Copy and paste the following into the Git Bash prompt and hit Enter:
 
