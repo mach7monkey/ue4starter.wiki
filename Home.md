@@ -7,7 +7,7 @@ You should already have Unreal Engine 4 installed and Visual Studio 2015 configu
 * Visual Studio 2015
 * Clang 3.5.0 (https://wiki.unrealengine.com/Compiling_For_Linux)
 * VirtualBox 5.0.20 (https://www.virtualbox.org/wiki/Downloads)
-* Unreal Engine 4 (4.12 at the time of this writing)
+* Unreal Engine 4.12
 * Git Bash (included with the Git client https://git-scm.com/downloads)
 
 _NOTE: Specific versions provided at time of writing. I'll try to keep this updated but your mileage may vary._
