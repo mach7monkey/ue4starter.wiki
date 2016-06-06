@@ -1,4 +1,4 @@
-The UE4 Starter Script was designed to assist game developers and hobbyists speed up the process of setting up a new Unreal Engine 4 project with additional features and content to help you get started on a large world with a local virtual machine running CentOS Linux for a multiplayer server.
+The UE4 Starter Script was designed to assist game developers and hobbyists speed up the process of setting up a new Unreal Engine 4 project with additional features and content to help them get started on a large open world with a local virtual machine running CentOS Linux for a multiplayer server.
 
 You should already have Unreal Engine 4 installed and Visual Studio 2015 configured with the Clang CrossToolChain for compiling a Linux Game Server. 
 
