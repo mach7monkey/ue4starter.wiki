@@ -2,11 +2,15 @@
 
 The UE4 Starter Script was designed to assist game developers and hobbyists speed up the process of setting up a new Unreal Engine 4 project with additional features and content to help them get started on a large open world with a local virtual machine running CentOS Linux to be used as a multiplayer server.
 
+***
+
 **Getting Started**
 
 You should already have Unreal Engine 4 installed and Visual Studio 2015 configured with the Clang Cross Tool Chain for compiling a Linux Game Server. 
 
 This will create a Linux virtual machine with 2 CPUs and 4GB of memory and you'll need roughly 10GB of free disk space for the server and the project files.
+
+***
 
 **Prerequisites**
 * Windows 7/8/10
