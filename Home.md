@@ -6,9 +6,9 @@ The UE4 Starter Script was designed to assist game developers and hobbyists spee
 
 **Getting Started**
 
-You should already have Unreal Engine 4 installed and Visual Studio 2015 configured with the Clang Cross Tool Chain for compiling a Linux Game Server. 
+This will create a Linux virtual machine with 2 CPUs and 4GB of memory and you'll need roughly 10GB of free disk space for the server and the project files so make sure you have a system that can handle it.
 
-This will create a Linux virtual machine with 2 CPUs and 4GB of memory and you'll need roughly 10GB of free disk space for the server and the project files.
+You should already have Unreal Engine 4 installed and Visual Studio 2015 configured with the Clang Cross Tool Chain  for compiling a Linux Game Server (link to instructions below). 
 
 ***
 
