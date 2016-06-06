@@ -17,7 +17,5 @@ _NOTE: Specific versions provided at time of writing. I'll try to keep this upda
 2. Using Windows File Explorer, locate the directory of your project, right-click on it and choose "Git Bash Here"
 
 3. Copy and paste the following into the Git Bash prompt and hit Enter:
-   `git clone https://github.com/mach7monkey/ue4starter.git && ./ue4starter/generate.sh`
 
-4. Drink a cold beer!
-
+`git clone https://github.com/mach7monkey/ue4starter.git && ./ue4starter/generate.sh`
