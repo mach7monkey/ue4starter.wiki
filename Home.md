@@ -28,5 +28,5 @@ _NOTE: Specific versions provided at time of writing. I'll try to keep this upda
 
 **Advanced Instructions**
 
-Do steps 1 and 2 but just clone the repository and then modify the generate.sh file to your liking before you execute it.
+Do steps 1 and 2 from the General Instructions but just clone the repository and then modify the generate.sh file to your liking before you execute it.
 
