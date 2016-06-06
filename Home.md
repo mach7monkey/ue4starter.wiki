@@ -14,7 +14,7 @@ _NOTE: Specific versions provided at time of writing. I'll try to keep this upda
 
 ***
 
-**Instructions**
+**General Instructions**
 
 1. Create a new Unreal Engine C++ project on a disk with at least ~10GB free space.
 
@@ -23,3 +23,10 @@ _NOTE: Specific versions provided at time of writing. I'll try to keep this upda
 3. Copy and paste the following into the Git Bash prompt and hit Enter:
 
 `git clone https://github.com/mach7monkey/ue4starter.git && ./ue4starter/generate.sh`
+
+***
+
+**Advanced Instructions**
+
+Do steps 1 and 2 but just clone the repository and then modify the generate.sh file to your liking before you execute it.
+
