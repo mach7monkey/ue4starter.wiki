@@ -1,4 +1,6 @@
-_NOTE: Specific versions provided at time of writing. I'll try to keep this updated but your mileage may vary._
+The UE4 Starter Script was designed to assist game developers and hobbyists speed up the process of setting up a new Unreal Engine 4 project with additional features and content to help you get started on a large world with a local virtual machine running CentOS Linux for a multiplayer server.
+
+You should already have Unreal Engine 4 installed and Visual Studio 2015 configured with the Clang CrossToolChain for compiling a Linux Game Server. 
 
 **Requirements**
 * Windows 7/8/10
@@ -7,6 +9,8 @@ _NOTE: Specific versions provided at time of writing. I'll try to keep this upda
 * VirtualBox 5.0.20 (https://www.virtualbox.org/wiki/Downloads)
 * Unreal Engine 4 (4.12 at the time of this writing)
 * Git Bash (included with the Git client https://git-scm.com/downloads)
+
+_NOTE: Specific versions provided at time of writing. I'll try to keep this updated but your mileage may vary._
 
 ***
 
